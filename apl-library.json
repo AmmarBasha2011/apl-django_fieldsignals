@@ -1,20 +1,20 @@
 {
-  "name": "django_fieldsignals",
-  "package": "django-fieldsignals",
-  "version": "1.0.0",
-  "title": "مكتبة django_fieldsignals — مكتبة fieldsignals للغة APL للغة APL",
-  "description": "مكتبة fieldsignals للغة APL. كلمات عربية للغة APL تلف حزمة fieldsignals.",
-  "entry": "django_fieldsignals_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-fieldsignals"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_fieldsignals"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_fieldsignals"
+ "name": "django_fieldsignals",
+ "package": "django-fieldsignals",
+ "version": "1.0.0",
+ "title": "مكتبة django_fieldsignals للغة APL",
+ "description": "مكتبة fieldsignals للغة APL. كلمات عربية للغة APL تلف حزمة fieldsignals.",
+ "entry": "django_fieldsignals_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-fieldsignals"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_fieldsignals"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_fieldsignals"
 }
